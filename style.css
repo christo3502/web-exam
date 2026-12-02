@@ -1,0 +1,20 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    text-align:center;
+    background-color: aqua;
+
+}
+header{
+    background: fixed;
+    color: brown;
+}
+footer{
+    padding: 250px;
+}
+.services{
+    background: fixed;
+    color: gold
+
+}
+
